@@ -15,7 +15,8 @@ Target repository: <https://github.com/CalcProgrammer1/OpenRGB/issues>
 
 **Device:** 3 ARGB fans daisy-chained on JRAINBOW1 (3-pin 5V), ~18 LEDs total.
 
-**OpenRGB version:** `<fill in>` (Windows `<fill in>`).
+**OpenRGB version:** 1.1 (commit `8e16de2`, 2026-10-16), portable Windows x64
+build on Windows 10 22H2 (19045).
 
 ### Actual behaviour
 
@@ -85,7 +86,7 @@ Happy to test patches on the hardware.
 
 ## Notes before filing
 
-- Fill in the OpenRGB version and Windows build.
+- Version and OS are already filled in (OpenRGB 1.1, Windows 10 19045, BIOS 1.L0).
 - Attach an OpenRGB debug log (`--loglevel 6`) if possible.
 - If an issue for this board already exists, add this as a comment instead of
   opening a duplicate.

@@ -85,6 +85,16 @@ Device: ... (\\?\HID#VID_1462&PID_7D14#...)
 
 `flags 0x14` means brightness 5 (bits 2..6). `0x84` would be brightness 1.
 
+### GUI
+
+```bat
+set-fans-gui.cmd
+```
+
+A small window with a color picker, a brightness slider (0..10) and the LED
+count. It uses the same HID layer (`lib/MsiArgb.ps1`) and remembers the last
+settings in `%APPDATA%\MsiArgbFans\settings.json`.
+
 ## Autostart (optional)
 
 Settings are stored by the controller, so normally you only need to run this
