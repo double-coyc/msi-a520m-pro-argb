@@ -77,7 +77,7 @@ hypotheses based on the packet comparison, not a confirmed patch.
 ### Workaround
 
 I published a standalone PowerShell tool that sends the working packet:
-<https://github.com/double-coyc/msi-a520m-pro-arg>
+<https://github.com/double-coyc/msi-a520m-pro-argb>
 
 Happy to test patches on the hardware.
 
