@@ -19,6 +19,12 @@ Suggested labels: `Motherboard`, `MSI`.
 **Board:** MSI A520M PRO (MS-7D14), Mystic Light 185-byte HID interface,
 `VID_1462` / `PID_7D14`.
 
+**History:** the board was added after issue
+[#5010](https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/5010), so it is
+detected and the 185-byte controller is used — but the packet it sends does not
+work on this board. This report is about that packet, not a duplicate device
+request.
+
 **Device:** 3 ARGB fans daisy-chained on JRAINBOW1 (3-pin 5V), ~18 LEDs total.
 
 **OpenRGB version:** 1.1 (commit `8e16de2`, 2026-10-16), portable Windows x64
@@ -92,8 +98,9 @@ Happy to test patches on the hardware.
 
 ## Notes before filing
 
-- Searched the GitLab tracker for `7D14` and `A520M` — no existing issues at the
-  time of writing.
+- Searched the GitLab tracker for `7D14` and `A520M`. The only related entry is
+  the closed device request #5010 (the board was added, then this packet bug
+  surfaced), so this is not a duplicate.
 - Copy everything from `## Body` down to the end of the `### Workaround` section.
 - Version and OS are already filled in (OpenRGB 1.1, Windows 10 19045, BIOS 1.L0).
 - Attach an OpenRGB debug log (`--loglevel 6`) if possible.
