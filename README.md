@@ -33,7 +33,7 @@ Full packet layout, offsets and bit meanings: **[docs/protocol.md](docs/protocol
 | Motherboard | MSI A520M PRO (MS-7D14) |
 | Header | JRAINBOW1 (3-pin 5V ARGB) |
 | Fans | 3 × Formula V Line Air Mesh G6 Plus AR, daisy-chained (~18 LEDs total) |
-| OS | Windows 11, Windows PowerShell 5.1 |
+| OS | Windows 10 Pro 22H2 (build 19045), Windows PowerShell 5.1 |
 | HID device | `VID_1462` / `PID_7D14` |
 
 ## Requirements

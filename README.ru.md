@@ -33,7 +33,7 @@ Center и без OpenRGB.
 | Плата | MSI A520M PRO (MS-7D14) |
 | Разъём | JRAINBOW1 (3-pin 5V ARGB) |
 | Вентиляторы | 3 × Formula V Line Air Mesh G6 Plus AR, последовательно (~18 диодов) |
-| ОС | Windows 11, Windows PowerShell 5.1 |
+| ОС | Windows 10 Pro 22H2 (сборка 19045), Windows PowerShell 5.1 |
 | HID-устройство | `VID_1462` / `PID_7D14` |
 
 ## Требования
