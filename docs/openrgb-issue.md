@@ -4,9 +4,10 @@ Suggested title:
 
 > MSI A520M PRO (MS-7D14): JRAINBOW1 only lights the first LED, brightness has no effect
 
-Target repository: <https://github.com/CalcProgrammer1/OpenRGB/issues>
+Target: **GitLab** — the GitHub repository is a mirror with issues disabled:
+<https://gitlab.com/CalcProgrammer1/OpenRGB/-/issues/new>
 
----
+Suggested labels: `Motherboard`, `MSI`.
 
 ## Body
 
@@ -86,7 +87,8 @@ Happy to test patches on the hardware.
 
 ## Notes before filing
 
+- Searched the GitLab tracker for `7D14` and `A520M` — no existing issues at the
+  time of writing.
+- Copy everything from `## Body` down to the end of the `### Workaround` section.
 - Version and OS are already filled in (OpenRGB 1.1, Windows 10 19045, BIOS 1.L0).
 - Attach an OpenRGB debug log (`--loglevel 6`) if possible.
-- If an issue for this board already exists, add this as a comment instead of
-  opening a duplicate.
