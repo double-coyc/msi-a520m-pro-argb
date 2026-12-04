@@ -156,9 +156,12 @@ Details: [docs/protocol.md](docs/protocol.md).
 
 ## OpenRGB upstream
 
-The real fix belongs in OpenRGB's
-`MSIMotherboard185Controller`. A ready-to-file issue draft with the findings is
-in [docs/openrgb-issue.md](docs/openrgb-issue.md).
+The real fix belongs in OpenRGB's `MSIMotherboard185Controller`. A ready-to-file
+issue draft with the findings is in
+[docs/openrgb-issue.md](docs/openrgb-issue.md) — it has not been filed yet,
+because GitLab does not allow sign-ups from some regions. Ready-to-post versions
+for the community are in [docs/reddit-post.md](docs/reddit-post.md) and
+[docs/discord-post.md](docs/discord-post.md).
 
 ## License
 

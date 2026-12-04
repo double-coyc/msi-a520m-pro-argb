@@ -161,7 +161,10 @@ ONBOARD, JRGB2) — так делает MSI Center, и на этой плате 
 
 Правильное место для фикса — `MSIMotherboard185Controller` в OpenRGB. Готовый
 черновик issue с находками лежит в
-[docs/openrgb-issue.md](docs/openrgb-issue.md).
+[docs/openrgb-issue.md](docs/openrgb-issue.md) — он пока не отправлен, потому что
+GitLab не разрешает регистрацию из некоторых стран. Готовые тексты для
+сообщества: [docs/reddit-post.md](docs/reddit-post.md) и
+[docs/discord-post.md](docs/discord-post.md).
 
 ## Лицензия
 

@@ -1,5 +1,10 @@
 # OpenRGB issue draft
 
+> **Status:** not filed yet. GitLab excludes Russia (along with Belarus, Iran,
+> North Korea, Syria and Cuba) from its sign-up country list, so the reporter
+> cannot create an account. Everything below is ready to paste by anyone who
+> has a GitLab account.
+
 Suggested title:
 
 > MSI A520M PRO (MS-7D14): JRAINBOW1 only lights the first LED, brightness has no effect
