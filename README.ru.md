@@ -166,6 +166,9 @@ GitLab не разрешает регистрацию из некоторых с
 сообщества: [docs/reddit-post.md](docs/reddit-post.md) и
 [docs/discord-post.md](docs/discord-post.md).
 
+Опубликовано в r/OpenRGB 04.12.2026:
+<https://www.reddit.com/r/OpenRGB/comments/1ycvg7w/msi_a520m_pro_ms7d14_openrgb_lights_only_the/>
+
 ## Лицензия
 
 MIT — см. [LICENSE](LICENSE).

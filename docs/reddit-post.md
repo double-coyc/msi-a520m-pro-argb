@@ -1,5 +1,8 @@
 # Reddit post for r/OpenRGB
 
+**Posted 2026-12-04**, flair `Help - Workaround Found`:
+<https://www.reddit.com/r/OpenRGB/comments/1ycvg7w/msi_a520m_pro_ms7d14_openrgb_lights_only_the/>
+
 Subreddit: <https://www.reddit.com/r/OpenRGB/>
 
 ## Title

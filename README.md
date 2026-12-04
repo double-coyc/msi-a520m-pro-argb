@@ -163,6 +163,9 @@ because GitLab does not allow sign-ups from some regions. Ready-to-post versions
 for the community are in [docs/reddit-post.md](docs/reddit-post.md) and
 [docs/discord-post.md](docs/discord-post.md).
 
+Posted to r/OpenRGB on 2026-12-04:
+<https://www.reddit.com/r/OpenRGB/comments/1ycvg7w/msi_a520m_pro_ms7d14_openrgb_lights_only_the/>
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
