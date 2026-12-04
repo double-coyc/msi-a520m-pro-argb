@@ -166,6 +166,9 @@ for the community are in [docs/reddit-post.md](docs/reddit-post.md) and
 Posted to r/OpenRGB on 2026-12-04:
 <https://www.reddit.com/r/OpenRGB/comments/1ycvg7w/msi_a520m_pro_ms7d14_openrgb_lights_only_the/>
 
+Posted to the OpenRGB Discord (`#openrgb-tech-support`) on 2026-12-04:
+<https://discord.com/channels/699861463375937578/722900386028978186/1578477881292488835>
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

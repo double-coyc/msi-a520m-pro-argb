@@ -1,5 +1,8 @@
 # Discord post for the OpenRGB server
 
+**Posted 2026-12-04** in `#openrgb-tech-support`:
+<https://discord.com/channels/699861463375937578/722900386028978186/1578477881292488835>
+
 Invite: <https://discord.gg/AQwjJPY>. Post in a support/help channel, not in a
 general chat. Keep it under 2000 characters, no tables.
 
