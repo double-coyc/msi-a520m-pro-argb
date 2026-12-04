@@ -1,7 +1,7 @@
 # Discord post for the OpenRGB server
 
-Keep it under 2000 characters, no tables. Post in a support/help channel, not in
-a general chat.
+Invite: <https://discord.gg/AQwjJPY>. Post in a support/help channel, not in a
+general chat. Keep it under 2000 characters, no tables.
 
 ---
 
