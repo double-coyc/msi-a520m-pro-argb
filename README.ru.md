@@ -172,6 +172,9 @@ GitLab не разрешает регистрацию из некоторых с
 Опубликовано в Discord OpenRGB (`#openrgb-tech-support`) 04.12.2026:
 <https://discord.com/channels/699861463375937578/722900386028978186/1578477881292488835>
 
+Перепост в `#development` 06.12.2026 (по совету Kasslim):
+<https://discord.com/channels/699861463375937578/720417617109843988/1579057565772423279>
+
 ## Лицензия
 
 MIT — см. [LICENSE](LICENSE).

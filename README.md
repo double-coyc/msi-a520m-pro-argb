@@ -169,6 +169,9 @@ Posted to r/OpenRGB on 2026-12-04:
 Posted to the OpenRGB Discord (`#openrgb-tech-support`) on 2026-12-04:
 <https://discord.com/channels/699861463375937578/722900386028978186/1578477881292488835>
 
+Reposted to `#development` on 2026-12-06, as suggested there:
+<https://discord.com/channels/699861463375937578/720417617109843988/1579057565772423279>
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
