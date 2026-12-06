@@ -3,6 +3,10 @@
 **Posted 2026-12-04**, flair `Help - Workaround Found`:
 <https://www.reddit.com/r/OpenRGB/comments/1ycvg7w/msi_a520m_pro_ms7d14_openrgb_lights_only_the/>
 
+**Reposted 2026-12-06** in r/MSI_Gaming (Reddit suggested that community),
+flair `Troubleshooting`, as a shorter summary linking back to the original:
+<https://www.reddit.com/r/MSI_Gaming/comments/1ye5rv9/msi_a520m_pro_ms7d14_found_why_openrgb_lights/>
+
 Subreddit: <https://www.reddit.com/r/OpenRGB/>
 
 ## Title
